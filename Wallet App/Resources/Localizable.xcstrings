@@ -1,0 +1,342 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ left" : {
+
+    },
+    "%@ out this month" : {
+
+    },
+    "%lld days" : {
+
+    },
+    "%lld items" : {
+
+    },
+    "↑  Money in" : {
+
+    },
+    "↓  Money out" : {
+
+    },
+    "+ New budget" : {
+
+    },
+    "Account" : {
+
+    },
+    "Add" : {
+
+    },
+    "Add note" : {
+
+    },
+    "Add transaction" : {
+
+    },
+    "All" : {
+
+    },
+    "All accounts" : {
+
+    },
+    "Amount %@" : {
+
+    },
+    "Bills" : {
+
+    },
+    "Budgets" : {
+
+    },
+    "Cancel" : {
+
+    },
+    "Card" : {
+
+    },
+    "Cash" : {
+
+    },
+    "Category" : {
+
+    },
+    "Choose a photo" : {
+
+    },
+    "Couldn't delete" : {
+
+    },
+    "Couldn't load budgets: %@" : {
+
+    },
+    "Couldn't load transactions: %@" : {
+
+    },
+    "Couldn't load your wallet: %@" : {
+
+    },
+    "Couldn't save" : {
+
+    },
+    "Date" : {
+
+    },
+    "Decimal separator" : {
+
+    },
+    "Delete" : {
+
+    },
+    "Delete budget" : {
+
+    },
+    "Delete this budget? Your transactions stay unchanged." : {
+
+    },
+    "Delete this transaction?" : {
+
+    },
+    "Deleted account" : {
+
+    },
+    "Done" : {
+
+    },
+    "e.g. Biedronka" : {
+
+    },
+    "Earned" : {
+
+    },
+    "Eating out" : {
+
+    },
+    "Edit budget" : {
+
+    },
+    "Edit transaction" : {
+
+    },
+    "Edits the budget" : {
+
+    },
+    "Enter an amount like 1250,00." : {
+
+    },
+    "Enter how much is in this account right now. Your transactions stay unchanged." : {
+
+    },
+    "Enter manually instead" : {
+
+    },
+    "Everything you add or scan will show up here." : {
+
+    },
+    "Expense" : {
+
+    },
+    "Flatten the receipt and keep the whole thing in view." : {
+
+    },
+    "Fun" : {
+
+    },
+    "Gift" : {
+
+    },
+    "Good afternoon" : {
+
+    },
+    "Good evening" : {
+
+    },
+    "Good morning" : {
+
+    },
+    "Groceries" : {
+
+    },
+    "Health" : {
+
+    },
+    "History" : {
+
+    },
+    "Home" : {
+
+    },
+    "Income" : {
+
+    },
+    "Invalid amount" : {
+
+    },
+    "Items (%lld)" : {
+
+    },
+    "May be misread" : {
+
+    },
+    "Money out, by how you paid" : {
+
+    },
+    "Monthly limit" : {
+
+    },
+    "Net %@" : {
+
+    },
+    "New budget" : {
+
+    },
+    "New transaction" : {
+
+    },
+    "Next month" : {
+
+    },
+    "No budgets yet" : {
+
+    },
+    "No text was found. Try again with better light and the whole receipt in view." : {
+
+    },
+    "No transactions yet" : {
+
+    },
+    "Note" : {
+
+    },
+    "Nothing matches these filters" : {
+
+    },
+    "Nothing spent this month" : {
+
+    },
+    "OK" : {
+
+    },
+    "Other" : {
+
+    },
+    "Other income" : {
+
+    },
+    "Over by %@" : {
+
+    },
+    "Paid with" : {
+
+    },
+    "Previous month" : {
+
+    },
+    "Reading receipt…" : {
+
+    },
+    "Recent" : {
+
+    },
+    "Refund" : {
+
+    },
+    "Repeats every month starting in %@." : {
+
+    },
+    "Review receipt" : {
+
+    },
+    "Salary" : {
+
+    },
+    "Save" : {
+
+    },
+    "Save budget" : {
+
+    },
+    "Save expense" : {
+
+    },
+    "Save income" : {
+
+    },
+    "Scan" : {
+
+    },
+    "Scan a receipt" : {
+
+    },
+    "Scan receipt" : {
+
+    },
+    "Scan with camera" : {
+
+    },
+    "See all" : {
+
+    },
+    "Set %@ balance" : {
+
+    },
+    "Set a monthly limit for a category to see how much you have left." : {
+
+    },
+    "Sets the current balance" : {
+
+    },
+    "Shopping" : {
+
+    },
+    "Something went wrong" : {
+
+    },
+    "Spent" : {
+
+    },
+    "Spent of %@" : {
+
+    },
+    "Store" : {
+
+    },
+    "Tap Add or Scan to record your first expense." : {
+
+    },
+    "The items add up to %@. Check the total before saving." : {
+
+    },
+    "This image couldn't be opened." : {
+
+    },
+    "Today" : {
+
+    },
+    "Total" : {
+
+    },
+    "Total balance" : {
+
+    },
+    "Total balance %@" : {
+
+    },
+    "Transaction type" : {
+
+    },
+    "Transport" : {
+
+    },
+    "We couldn't find a total on this receipt. Try again or add the expense manually." : {
+
+    },
+    "We'll read the store, the items and the total, then you can check everything before saving." : {
+
+    },
+    "Yesterday" : {
+
+    }
+  },
+  "version" : "1.0"
+}
